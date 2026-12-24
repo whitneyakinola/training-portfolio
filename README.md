@@ -26,7 +26,7 @@ I turn complex technical products into training people can use. I was a MuleSoft
 
 ## Featured work
 
-### Hybrid MuleSoft course
+### Hybrid MuleSoft cohort
 
 **Client:** A MuleSoft training provider | **Role:** Technical Curriculum Architect | **2026**
 
@@ -41,7 +41,7 @@ I turn complex technical products into training people can use. I was a MuleSoft
 
 **What I learned:** Learners told us the walkthroughs were too long and they lost their place. Breaking them into smaller steps is the priority for the next version.
 
-### Flagship MuleSoft course: DataWeave module
+### Flagship MuleSoft ILT course: DataWeave module
 
 **Client:** A MuleSoft training provider | **Role:** Technical Curriculum Architect | **2025**
 
