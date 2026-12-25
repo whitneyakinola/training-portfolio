@@ -8,7 +8,7 @@ I turn complex technical products into training people can use. I was a MuleSoft
 - **B.S. in Computer Science**, University of Maryland
 - **MuleSoft Certified Developer, Level 1** and **MuleSoft Certified Associate**
 
-[LinkedIn and recommendations](https://www.linkedin.com/in/whitneyakinola) | [Future Proof Consulting Services](https://futureproofconsult.com) | [Trailblazer Profile](https://www.salesforce.com/trailblazer/whitneydakinola} 
+[LinkedIn and recommendations](https://www.linkedin.com/in/whitneyakinola) | [Future Proof Consulting Services](https://futureproofconsult.com) | [Trailblazer Profile](https://www.salesforce.com/trailblazer/whitneydakinola)
 
 ---
 
